@@ -18,8 +18,8 @@
 */
 
 module.exports = {
-  BOT_TOKEN: "8921048931:AAFBZEwuqaK1lTpbpJaokrYtKwCvgexD8Oc",
-  OWNER_IDS: ["8936532141"],
+  BOT_TOKEN: "8776444524:AAHjm7SN8zQv4O-5_RB8Uux_TYAdy5s25as",
+  OWNER_IDS: ["7903440270"],
   // File video menu Telegram (MP4 dengan audio)
   MENU_VIDEO_PATH: "./assets/menu.mp4"
 };
